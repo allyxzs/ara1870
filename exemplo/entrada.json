@@ -1,0 +1,7 @@
+{
+  "passportMonths": 36,
+  "documents": 5,
+  "queueMin": 60,
+  "bufferMin": 120,
+  "insuranceDays": 30
+}
